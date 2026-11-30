@@ -1,17 +1,17 @@
 eppo_code,latin_name,pot_value
 avesa,avena sativa,0
-capbp,capsella bursa-pastoris,0.26474455298045135
-cirar,cirsium arvense,1.2870178417815308
-ephex,euphorbiaceae,0.5688312757243718
-gerss,geranium species,0.9325569882353614
+capbp,capsella bursa-pastoris,0.26415310946791465
+cirar,cirsium arvense,0.7775575864059532
+ephex,euphorbiaceae,0.5310061118026596
+gerss,geranium species,0.8831134530703502
 horvw,hordeum vulgare,0
-lamss,lamium species,1.4946906200619607
-lolpe,lolium perenne,0.027093198911539416
+lamss,lamium species,0.8129783710953997
+lolpe,lolium perenne,0.02502314661684512
 matin,tripleurospermum inodorum,0
-paprh,papaver rhoeas,0.5809242153416131
-rapsr,raphanus sativus,3.9969430074639662
-senss,senecio species,0.5648400794159174
+paprh,papaver rhoeas,0.5727918670394742
+rapsr,raphanus sativus,3.6417703325155983
+senss,senecio species,0.5134054774312755
 soil,NA,0
-tarof,taraxacum officinale,3.238107882672071
-trfre,trifolium repens,1.4029535811519975
-verss,veronica species,0.7770363591545888
+tarof,taraxacum officinale,2.790851760097099
+trfpr,trifolium pratense l.,1.074594522881127
+verss,veronica species,0.6228912879201848

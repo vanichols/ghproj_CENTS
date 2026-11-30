@@ -27,13 +27,13 @@ lolpe,lolium perenne,p_cont1,3.6
 lolpe,lolium perenne,p_cont2,3.6
 lolpe,lolium perenne,p_cont3_floral_nectar_parts,0
 lolpe,lolium perenne,harm3,1
-trfre,trifolium repens,pol1,8403.821807
-trfre,trifolium repens,pol2,14156.07938
-trfre,trifolium repens,pol3,54.36563657
-trfre,trifolium repens,p_cont1,4.27
-trfre,trifolium repens,p_cont2,4.27
-trfre,trifolium repens,p_cont3_floral_nectar_parts,0
-trfre,trifolium repens,harm3,3
+trfpr,trifolium pratense l.,pol1,61.16134114
+trfpr,trifolium pratense l.,pol2,61553.42083
+trfpr,trifolium pratense l.,pol3,61.16134114
+trfpr,trifolium pratense l.,p_cont1,11.56
+trfpr,trifolium pratense l.,p_cont2,11.56
+trfpr,trifolium pratense l.,p_cont3_floral_nectar_parts,0
+trfpr,trifolium pratense l.,harm3,1
 tarof,taraxacum officinale,pol1,22358.4396
 tarof,taraxacum officinale,pol2,8222.379074
 tarof,taraxacum officinale,pol3,58569.22721

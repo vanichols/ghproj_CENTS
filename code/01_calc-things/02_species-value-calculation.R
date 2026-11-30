@@ -4,14 +4,16 @@
 # 13 june 2025 - update values to use 'organ' level
 # 11 aug 2025 - cleaned up a little to get marco feedback
 
-theme_set(theme_bw())
 
 #--run if you don't have this package
-#devtools::install_github("vanichols/CENTSdata")
+#pak::pak("vanichols/CENTSdata")
 
 library(tidyverse)
 library(readxl)
 library(CENTSdata)
+
+theme_set(theme_bw())
+
 
 #--make sure package works
 cents_species
