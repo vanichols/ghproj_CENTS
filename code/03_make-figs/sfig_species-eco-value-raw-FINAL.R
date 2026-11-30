@@ -42,6 +42,11 @@ d %>%
   geom_col(aes(fill = eco_service), color = "black") +
   coord_flip()
 
+d |> 
+  filter(eppo_code == "trfpr") |> 
+  group_by(eco_cat) |> 
+  summarise(value = max(sc_value2))
+
 #--make it nice
 d1 <- 
   d %>% 
@@ -52,7 +57,7 @@ d1 <-
          eco_subcat = paste("Subcategory ", eco_subcat))
 
 #--highlight the cover crop species
-#--RAPSR, LOLPE, TRFRE
+#--RAPSR, LOLPE, TRFPR
 # Create custom labels: Bold only B and D
 #--
 custom_labels <- 
@@ -64,7 +69,7 @@ custom_labels <-
   mutate(eppo_code = case_when(
     eppo_code == "RAPSR"~ "<b>RAPSR</b>",
     eppo_code == "LOLPE"~ "<b>LOLPE</b>",
-    eppo_code == "TRFRE"~ "<b>TRFRE</b>",
+    eppo_code == "TRFPR"~ "<b>TRFPR</b>",
     TRUE ~ eppo_code)) |> 
   pull(eppo_code) 
 

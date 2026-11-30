@@ -26,6 +26,10 @@ d3 <-
   d2 %>% 
   left_join(d1)
 
+#--check trfpr
+d3 |> 
+  filter(eppo_code == "trfpr")
+
 #--assign RAPSR a value of 0, just to see what happens
 d3alt <- 
   d2 |> 

@@ -32,6 +32,10 @@ d1c <-
   d1b %>% 
   left_join(cents_eukey)
 
+#--write for supplemental figure
+d1c |> 
+  write_csv("data/sfig-data_community-value-by-trt.csv")
+
 #--mean value for each cc, till, straw
 d1d <- 
   d1c %>% 
